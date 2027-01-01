@@ -1,14 +1,11 @@
 {
- "surum": "0.2.1",
- "dosya": "Blex-Atolye-Kurulum-0.2.1.exe",
- "boyut": 14638638,
- "sha256": "5b47fe22f9b00c8eada7031cabe4dc09f43b92c5cb8e1b603b4b1a1a15404be3",
+ "surum": "0.2.2",
+ "dosya": "Blex-Atolye-Kurulum-0.2.2.exe",
+ "boyut": 14641821,
+ "sha256": "a50868686411416d4128e99cf6f7861f126912eaf3b5675e817702b5df2372da",
  "yenilik": [
-  "Programın adı artık Atölye, markası Blex. Logo, kurulum ve yazılar buna göre düzenlendi.",
-  "Kurma ve kaldırma ekranları yenilendi: Atölye görünümü, baykuş logosu ve masaüstü simgesi seçimi.",
-  "Program başlarken logolu yükleme ekranı görünür, ardından logo parlayarak ana sayfa açılır. Uygulama simgesi de yeni baykuş oldu.",
-  "Pencerenin çerçevesi seçtiğin temanın renginde. Temayı değiştirince sonraki açılışta uyar. Soru kutuları da Atölye'nin kendi görünümünde.",
-  "Araştırmayı, yazmayı ve denetlemeyi hangi yapay zekânın yapacağını seçersin: Claude, ChatGPT, Gemini ya da tek biri. Bağlantıları Ayarlarım'dan takıp çıkarabilirsin.",
-  "ChatGPT ve Gemini ile metin hazırlama deneme aşamasında, gerçek hesapla henüz denenmedi. Claude ile denendi."
+  "Masaüstünde ve Başlat menüsünde eski sarı logonun görünmesi düzeltildi. Logo yenilenince artık hemen değişir.",
+  "Program penceresinin ve görev çubuğunun simgesi de güncellemeden sonra eski logoda kalmaz.",
+  "Güncelleme, masaüstünde duran Atölye simgesini yeni logoyla yeniler; sildiğin simgeyi geri koymaz."
  ]
 }

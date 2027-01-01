@@ -2,7 +2,7 @@
 
 **Blex** markasının video stüdyosu. Fikrini videoya çeviren Windows programı.
 
-## [⬇ Atölye 0.2.1 sürümünü indir](https://github.com/Blexien/Blex-Atolye-Surumler/raw/main/Blex-Atolye-Kurulum-0.2.1.exe)
+## [⬇ Atölye 0.2.2 sürümünü indir](https://github.com/Blexien/Blex-Atolye-Surumler/raw/main/Blex-Atolye-Kurulum-0.2.2.exe)
 
 1. Dosyayı indir ve aç.
 2. Windows "bilgisayarınızı korudu" derse **Ek bilgi**, sonra **Yine de çalıştır** de. Dosya henüz imzalı olmadığı için bu uyarı çıkabilir.
@@ -15,6 +15,12 @@ Windows 10 ya da 11 (64 bit) gerekir.
 Program yeni sürümü kendisi bulur, üstte **Güncelle** düğmesi çıkar. Videoların ve ayarların yerinde kalır. İstersen buradaki yeni dosyayı eskisinin üstüne de kurabilirsin.
 
 ## Sürüm notları
+
+### 0.2.2 — Logo düzeltmesi
+
+- Masaüstünde ve Başlat menüsünde eski sarı logonun görünmesi düzeltildi. Logo yenilenince artık hemen değişir.
+- Program penceresinin ve görev çubuğunun simgesi de güncellemeden sonra eski logoda kalmaz.
+- Güncelleme, masaüstünde duran Atölye simgesini yeni logoyla yeniler; sildiğin simgeyi geri koymaz.
 
 ### 0.2.1 — Yeni görünüm ve yapay zekâ seçimi
 
