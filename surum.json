@@ -1,11 +1,11 @@
 {
- "surum": "0.2.2",
- "dosya": "Blex-Atolye-Kurulum-0.2.2.exe",
- "boyut": 14641821,
- "sha256": "a50868686411416d4128e99cf6f7861f126912eaf3b5675e817702b5df2372da",
+ "surum": "0.2.3",
+ "dosya": "Blex-Atolye-Kurulum-0.2.3.exe",
+ "boyut": 14668830,
+ "sha256": "4c5092d09b556ea219ceef98ebb1bcc3947de4262aae53b85a18a4e2233e2548",
  "yenilik": [
-  "Masaüstünde ve Başlat menüsünde eski sarı logonun görünmesi düzeltildi. Logo yenilenince artık hemen değişir.",
-  "Program penceresinin ve görev çubuğunun simgesi de güncellemeden sonra eski logoda kalmaz.",
-  "Güncelleme, masaüstünde duran Atölye simgesini yeni logoyla yeniler; sildiğin simgeyi geri koymaz."
+  "Kurulum ekranına “Kurulacak yer” eklendi. Değiştir düğmesiyle Atölye'yi istediğin klasöre ya da diske kurabilirsin.",
+  "Güncellemeler seçtiğin yeri hatırlar. Atölye'yi başka yere kurarsan eski kopya kendiliğinden temizlenir.",
+  "Videoların, projelerin ve ayarların bu seçimden etkilenmez, yerinde kalır."
  ]
 }
