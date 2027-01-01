@@ -2,7 +2,7 @@
 
 **Blex** markasının video stüdyosu. Fikrini videoya çeviren Windows programı.
 
-## [⬇ Atölye 0.2.3 sürümünü indir](https://github.com/Blexien/Blex-Atolye-Surumler/raw/main/Blex-Atolye-Kurulum-0.2.3.exe)
+## [⬇ Atölye 0.2.3 sürümünü indir](https://github.com/Blexien/Blex-Atolye-video-studio/raw/main/Blex-Atolye-Kurulum-0.2.3.exe)
 
 1. Dosyayı indir ve aç.
 2. Windows "bilgisayarınızı korudu" derse **Ek bilgi**, sonra **Yine de çalıştır** de. Dosya henüz imzalı olmadığı için bu uyarı çıkabilir.
