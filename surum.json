@@ -1,10 +1,10 @@
 {
- "surum": "0.1.4",
- "dosya": "Blex-Atolye-Kurulum-0.1.4.exe",
- "boyut": 9348379,
- "sha256": "d5eac95615710ce2df6d370701c5e28c53a410678cd8a70ec29166d92d6777ee",
+ "surum": "0.1.5",
+ "dosya": "Blex-Atolye-Kurulum-0.1.5.exe",
+ "boyut": 9297793,
+ "sha256": "a181bdbd3ca4bd1148dcbd3fdd7cf588e5a6f9428eae2dae6b36c0dd493a748a",
  "yenilik": [
-  "Yeni orman teması",
-  "Sinematik ilk kurulum: her ekranda tek soru"
+  "Claude ve ChatGPT uygulaman varsa Claude Code ve Codex kendiliğinden bulunur",
+  "Kurulu olan program yeniden kurulmaya çalışılmaz"
  ]
 }

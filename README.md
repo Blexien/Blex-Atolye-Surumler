@@ -2,7 +2,7 @@
 
 Fikrini videoya çeviren Windows programı.
 
-## [⬇ Blex Atölye 0.1.4 sürümünü indir](https://github.com/Blexien/Blex-Atolye-Surumler/raw/main/Blex-Atolye-Kurulum-0.1.4.exe)
+## [⬇ Blex Atölye 0.1.5 sürümünü indir](https://github.com/Blexien/Blex-Atolye-Surumler/raw/main/Blex-Atolye-Kurulum-0.1.5.exe)
 
 1. Dosyayı indir ve aç.
 2. Windows "bilgisayarınızı korudu" derse **Ek bilgi**, sonra **Yine de çalıştır** de. Dosya henüz imzalı olmadığı için bu uyarı çıkabilir.
