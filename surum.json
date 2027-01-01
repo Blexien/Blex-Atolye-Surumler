@@ -1,10 +1,12 @@
 {
- "surum": "0.1.5",
- "dosya": "Blex-Atolye-Kurulum-0.1.5.exe",
- "boyut": 9297793,
- "sha256": "a181bdbd3ca4bd1148dcbd3fdd7cf588e5a6f9428eae2dae6b36c0dd493a748a",
+ "surum": "0.1.6",
+ "dosya": "Blex-Atolye-Kurulum-0.1.6.exe",
+ "boyut": 9303783,
+ "sha256": "ababcde0341e6fb381b740fad6e7a96e23eb0d0249be6e2b49a40437866275af",
  "yenilik": [
-  "Claude ve ChatGPT uygulaman varsa Claude Code ve Codex kendiliğinden bulunur",
-  "Kurulu olan program yeniden kurulmaya çalışılmaz"
+  "Ayarlar'da takılma düzeldi",
+  "Eski Blex'teki projelerin kurulu programda da görünür",
+  "Bozuk ses ve resim dosyaları eklenirken uyarılır",
+  "Çıkarılan sahne geri alınabilir"
  ]
 }
