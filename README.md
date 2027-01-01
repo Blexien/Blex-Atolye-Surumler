@@ -1,12 +1,12 @@
-# Blex Atölye
+# Atölye
 
-Fikrini videoya çeviren Windows programı.
+**Blex** markasının video stüdyosu. Fikrini videoya çeviren Windows programı.
 
-## [⬇ Blex Atölye 0.2.0 sürümünü indir](https://github.com/Blexien/Blex-Atolye-Surumler/raw/main/Blex-Atolye-Kurulum-0.2.0.exe)
+## [⬇ Atölye 0.2.1 sürümünü indir](https://github.com/Blexien/Blex-Atolye-Surumler/raw/main/Blex-Atolye-Kurulum-0.2.1.exe)
 
 1. Dosyayı indir ve aç.
 2. Windows "bilgisayarınızı korudu" derse **Ek bilgi**, sonra **Yine de çalıştır** de. Dosya henüz imzalı olmadığı için bu uyarı çıkabilir.
-3. **Kur**, sonra **Bitir** de. Masaüstüne simgesi gelir.
+3. **Kur** de, bitince **Atölye'yi aç** düğmesine bas. İstersen masaüstüne simgesi de gelir.
 
 Windows 10 ya da 11 (64 bit) gerekir.
 
@@ -15,6 +15,15 @@ Windows 10 ya da 11 (64 bit) gerekir.
 Program yeni sürümü kendisi bulur, üstte **Güncelle** düğmesi çıkar. Videoların ve ayarların yerinde kalır. İstersen buradaki yeni dosyayı eskisinin üstüne de kurabilirsin.
 
 ## Sürüm notları
+
+### 0.2.1 — Yeni görünüm ve yapay zekâ seçimi
+
+- Programın adı artık Atölye, markası Blex. Logo, kurulum ve yazılar buna göre düzenlendi.
+- Kurma ve kaldırma ekranları yenilendi: Atölye görünümü, baykuş logosu ve masaüstü simgesi seçimi.
+- Program başlarken logolu yükleme ekranı görünür, ardından logo parlayarak ana sayfa açılır. Uygulama simgesi de yeni baykuş oldu.
+- Pencerenin çerçevesi seçtiğin temanın renginde. Temayı değiştirince sonraki açılışta uyar. Soru kutuları da Atölye'nin kendi görünümünde.
+- Araştırmayı, yazmayı ve denetlemeyi hangi yapay zekânın yapacağını seçersin: Claude, ChatGPT, Gemini ya da tek biri. Bağlantıları Ayarlarım'dan takıp çıkarabilirsin.
+- ChatGPT ve Gemini ile metin hazırlama deneme aşamasında, gerçek hesapla henüz denenmedi. Claude ile denendi.
 
 ### 0.2.0 — Fikirden metne
 

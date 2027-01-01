@@ -1,14 +1,14 @@
 {
- "surum": "0.2.0",
- "dosya": "Blex-Atolye-Kurulum-0.2.0.exe",
- "boyut": 11295900,
- "sha256": "5fbe463e61eb402e70657e8eac3f0c25817cfe4b4752ea4d706bf2b98e93a15b",
+ "surum": "0.2.1",
+ "dosya": "Blex-Atolye-Kurulum-0.2.1.exe",
+ "boyut": 14638638,
+ "sha256": "5b47fe22f9b00c8eada7031cabe4dc09f43b92c5cb8e1b603b4b1a1a15404be3",
  "yenilik": [
-  "Fikrini yaz, metnin hazırlansın: Claude kaynakları araştırır, metni senin tonunda ve seçtiğin sürede yazar.",
-  "Ayrı bir denetim bilgileri kaynaklarla karşılaştırır. Kaynağı olmayan cümle düzeltilir ya da metinden çıkarılır, her bölümün kaynağını görürsün.",
-  "Metni elle değiştirebilir, “girişi kısalt” gibi bir istek yazabilir, son değişikliği geri alıp onaylayabilirsin.",
-  "Claude hakkın kullanılmadan önce izin istenir. İşi durdurabilirsin, yarım kalırsa biten adımdan sürer.",
-  "Projeler silinebilir ve Silinenler bölümünden geri getirilebilir. Teslim ekranına Klasörü aç, Ayarlarım’a Vazgeç eklendi.",
-  "Bildirimler düğmeleri kapatmaz, mikrofon uyarıları Türkçe, Geçmiş okunur, ekran yazısı 4 kelimeyle sınırlı, eşleme sesin yüklenmesini bekler."
+  "Programın adı artık Atölye, markası Blex. Logo, kurulum ve yazılar buna göre düzenlendi.",
+  "Kurma ve kaldırma ekranları yenilendi: Atölye görünümü, baykuş logosu ve masaüstü simgesi seçimi.",
+  "Program başlarken logolu yükleme ekranı görünür, ardından logo parlayarak ana sayfa açılır. Uygulama simgesi de yeni baykuş oldu.",
+  "Pencerenin çerçevesi seçtiğin temanın renginde. Temayı değiştirince sonraki açılışta uyar. Soru kutuları da Atölye'nin kendi görünümünde.",
+  "Araştırmayı, yazmayı ve denetlemeyi hangi yapay zekânın yapacağını seçersin: Claude, ChatGPT, Gemini ya da tek biri. Bağlantıları Ayarlarım'dan takıp çıkarabilirsin.",
+  "ChatGPT ve Gemini ile metin hazırlama deneme aşamasında, gerçek hesapla henüz denenmedi. Claude ile denendi."
  ]
 }
